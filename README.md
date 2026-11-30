@@ -2,8 +2,9 @@
 Web Development Project (No. 42), B.Sc., Semester III
 
 ## Live Demo
-- Netlify: add link
-- Vercel: add link
+
+- **Netlify:** https://employeemanagementsystem-0kiw.netlify.app
+- **Vercel:** https://employee-management-system-tau-six-32.vercel.app/
 
 ## Team
 | Name | Contribution |
