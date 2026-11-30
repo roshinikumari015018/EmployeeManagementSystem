@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Employee Management System">
+  <title>Employee Management System</title>
+  <link rel="icon" href="data:,">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <p class="logo">NL CORP.</p>
+    <nav id="nav" aria-label="Main"></nav>
+    <div class="promo">
+      <p>✦<br>AI FOR RESULTS<br>ANALYTICS</p>
+      <button class="btn" data-act="insight">Try now &gt;</button>
+    </div>
+    <div class="user"><span>OT</span><p><b>OLIVIA TIMBOYS</b><br>DESIGN LEAD</p></div>
+  </aside>
+  <main>
+    <header class="top">
+      <h1 id="title">Hello Olivia</h1>
+      <div class="tools">
+        <label>Role
+          <select id="role"><option>Admin</option><option>HR</option><option>Viewer</option></select>
+        </label>
+        <button class="icon" data-act="search" aria-label="Search employees">⌕</button>
+        <button class="icon" data-act="notify" aria-label="Notifications">🔔&#xFE0E;</button>
+        <button class="icon" data-act="theme" aria-label="Toggle dark mode">☽</button>
+        <button class="icon" data-act="logout" aria-label="Log out">⎋</button>
+      </div>
+    </header>
+    <section id="view" aria-live="polite"></section>
+  </main>
+  <dialog id="dialog">
+    <button class="icon close" data-act="close" aria-label="Close">✕</button>
+    <div id="dialog-body"></div>
+  </dialog>
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

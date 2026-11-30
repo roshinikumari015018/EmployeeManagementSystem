@@ -1,0 +1,22 @@
+@media (min-width: 900px) {
+  body { display: grid; grid-template-columns: 210px minmax(0, 1fr); min-height: 100vh; }
+  .sidebar { display: flex; flex-direction: column; gap: 16px; }
+  nav { flex-direction: column; overflow: visible; }
+  .promo { display: block; margin-top: auto; text-align: center; padding: 18px 8px; border-radius: var(--radius); background: linear-gradient(#f7f4ee, #b99f6c); color: #3d3524; font-size: .75rem; }
+  main { padding: 20px; }
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .user { display: flex; gap: 8px; align-items: center; font-size: .65rem; }
+  .user span { width: 32px; height: 32px; border-radius: 50%; background: #ddd; color: var(--navy); display: grid; place-items: center; }
+}
+@media (min-width: 1200px) {
+  .profile-grid { grid-template-columns: 1.2fr 1fr 1.3fr; }
+  .tasks { grid-column: 3; grid-row: 1 / span 2; }
+  .calendar { grid-column: 1 / span 2; grid-row: 2; }
+  .profile-grid .stats { grid-column: 1 / -1; grid-template-columns: repeat(5, 1fr); }
+}
+@media print {
+  .sidebar, .top, .btn, .close, .filters { display: none !important; }
+  body { display: block; background: #fff; color: #000; }
+  body:has(dialog[open]) main { display: none; }
+  dialog[open] { position: static; max-height: none; }
+}
