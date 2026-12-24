@@ -43,6 +43,3 @@ Open the folder in VS Code, right-click index.html, choose "Open with Live Serve
 
 ## Known Limitations
 Data stays in one browser. The role switch is not real security. Holidays are not handled.
-
-## AI Tool Usage Declaration
-The code was generated with Claude (Anthropic AI). List here what you changed or wrote yourself.
