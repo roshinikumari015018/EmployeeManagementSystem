@@ -9,8 +9,20 @@ Web Development Project (No. 42), B.Sc., Semester III
 ## Team
 | Name | Contribution |
 |---|---|
-| Roshini Kumari P | add details |
+| Roshini Kumari P (25BCS142) | Testing, deployment and documentation |
 
+## AI Tool Usage Declaration
+The code was generated with Claude (Anthropic AI).
+Claude also helped prepare the project documentation.
+
+My own work:
+- Uploaded the project to my GitHub repository.
+- Deployed the application online.
+- Ran the application and checked its features.
+- Studied the code and the salary and leave rules.
+- Reviewed the project documentation.
+
+I did not write the original code.
 ## Problem Statement
 HR staff need one place to manage employee records, attendance, leave and salary.
 
